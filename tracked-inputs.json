@@ -1,0 +1,71 @@
+{
+  "nix-cachyos-kernel": {
+    "rev": "51547019bd1763a699d58094eb390b00958a25a9",
+    "repo": "",
+    "updated_at": 1796460926
+  },
+  "ambiled": "8a9a9042f77129ea5aded8a98f0804a673332c1b",
+  "prefixer": {
+    "rev": "4832968a6bda7d5e3476a7a0ac871cd763ba9425",
+    "repo": ""
+  },
+  "plasmazones": {
+    "rev": "5f678c51f7d9462fa2345f95f26a347903ab92f7",
+    "repo": "",
+    "updated_at": 1796494850
+  },
+  "jovian": {
+    "rev": "558ff86ad63378942220ab0bc22b520e31857ee6",
+    "repo": "",
+    "updated_at": 1796497941
+  },
+  "icedos-github_icedos_apps": {
+    "rev": "98c5d982f1435da42c2c9f1be8bbb447cc376adb",
+    "repo": "",
+    "updated_at": 1796431706
+  },
+  "icedos-github_icedos_hardware": {
+    "rev": "3f08237a653146401e0a812c41806f8e27b63590",
+    "repo": "",
+    "updated_at": 1796461661
+  },
+  "icedos-github_icedos_kde": {
+    "rev": "d8e9b19f193095adfeca08a9786f3f95893c36be",
+    "repo": "",
+    "updated_at": 1796220896
+  },
+  "icedos-github_icedos_providers": {
+    "rev": "efbf9c9e0ab2b7eb56ddd0dcacfc31273229a55f",
+    "repo": "",
+    "updated_at": 1796220896
+  },
+  "icedos-github_icedos_tweaks": {
+    "rev": "48a8a2e6b08d490b9d110b92f15521a431f658a6",
+    "repo": "",
+    "updated_at": 1796220896
+  },
+  "icedos": {
+    "rev": "c0e541ee8414076c0bf20afebf8ee469a63ccd59",
+    "repo": "",
+    "updated_at": 1796083015
+  },
+  "icedos-github_icedos_desktop": {
+    "rev": "d57fef6d0805caab612fafe8d13b894e31110b55",
+    "repo": "",
+    "updated_at": 1796220896
+  },
+  "stylix": {
+    "rev": "2cb86ec704362b44bac4e3659af05f0b7c875217",
+    "repo": "",
+    "updated_at": 1796378451
+  },
+  "plasma-manager": {
+    "rev": "a19a2a029fa180911bd89c554dca1616e10f4c1d",
+    "repo": "github:nix-community/plasma-manager"
+  },
+  "icedos-github_icedos_gaming": {
+    "rev": "f72e742b83a31e5f035739e290a9b146ae910e85",
+    "repo": "",
+    "updated_at": 1796220896
+  }
+}
