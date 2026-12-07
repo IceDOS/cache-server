@@ -1,8 +1,8 @@
 {
   "nix-cachyos-kernel": {
-    "rev": "478b9f7d63f69c4db8a502626db02bd6c457cfbc",
+    "rev": "f1f1afcb06e6b9bb4cbda17dc00450a29f74af2f",
     "repo": "",
-    "updated_at": 1796537955
+    "updated_at": 1796659595
   },
   "ambiled": "8a9a9042f77129ea5aded8a98f0804a673332c1b",
   "prefixer": {
