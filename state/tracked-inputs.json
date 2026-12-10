@@ -23,27 +23,27 @@
   "icedos-github_icedos_apps": {
     "rev": "bfb54e4f7c1986be1c78ade2f1e85e4cf4799d01",
     "repo": "",
-    "updated_at": 1796784558
+    "updated_at": 1796897989
   },
   "icedos-github_icedos_hardware": {
-    "rev": "73b42e3527f177f58afe8ee15b293e4719c992ef",
+    "rev": "b47edeaf55c7852dfd74b201c9fd3178a572c46a",
     "repo": "",
-    "updated_at": 1796617277
+    "updated_at": 1796897989
   },
   "icedos-github_icedos_kde": {
-    "rev": "d8e9b19f193095adfeca08a9786f3f95893c36be",
+    "rev": "62a02182c71f994ad03a3876733e7ef3f84a5305",
     "repo": "",
-    "updated_at": 1796220896
+    "updated_at": 1796897989
   },
   "icedos-github_icedos_providers": {
     "rev": "efbf9c9e0ab2b7eb56ddd0dcacfc31273229a55f",
     "repo": "",
-    "updated_at": 1796220896
+    "updated_at": 1796897989
   },
   "icedos-github_icedos_tweaks": {
     "rev": "48a8a2e6b08d490b9d110b92f15521a431f658a6",
     "repo": "",
-    "updated_at": 1796220896
+    "updated_at": 1796897989
   },
   "icedos": {
     "rev": "c0e541ee8414076c0bf20afebf8ee469a63ccd59",
@@ -53,7 +53,7 @@
   "icedos-github_icedos_desktop": {
     "rev": "d57fef6d0805caab612fafe8d13b894e31110b55",
     "repo": "",
-    "updated_at": 1796220896
+    "updated_at": 1796897989
   },
   "stylix": {
     "rev": "2cb86ec704362b44bac4e3659af05f0b7c875217",
@@ -65,8 +65,8 @@
     "repo": "github:nix-community/plasma-manager"
   },
   "icedos-github_icedos_gaming": {
-    "rev": "297d7c624989ab09c69e19930f6b4d35956315ba",
+    "rev": "8ba1116b007fcae137708b8f73ac0f680200af4d",
     "repo": "",
-    "updated_at": 1796884048
+    "updated_at": 1796897989
   }
 }
