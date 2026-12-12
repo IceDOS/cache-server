@@ -65,8 +65,8 @@
     "repo": "github:nix-community/plasma-manager"
   },
   "icedos-github_icedos_gaming": {
-    "rev": "a8e35f5396cd6405f420027bc807b78ef32f6c6e",
+    "rev": "7df1d33be839b7b402c682722ad89d162dce0c3d",
     "repo": "",
-    "updated_at": 1797024935
+    "updated_at": 1797055471
   }
 }
