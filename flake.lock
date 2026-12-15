@@ -25,11 +25,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796074349,
-        "narHash": "sha256-ARr3UVUFG2xq0cT/xW44Rza+lHAQd4+JIZQ588skFGs=",
+        "lastModified": 1797280334,
+        "narHash": "sha256-4Lv+53kn65VV1wad7ixBcoCn2hL6h2vNYGjktGUa2NE=",
         "owner": "IceDOS",
         "repo": "core",
-        "rev": "c0e541ee8414076c0bf20afebf8ee469a63ccd59",
+        "rev": "1be4effd75128108600be1ead9ade0f23d354cfd",
         "type": "github"
       },
       "original": {
