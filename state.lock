@@ -1,0 +1,159 @@
+{
+  "nodes": {
+    "cache-server": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797509017,
+        "narHash": "sha256-VQROjixD/7viqBkosCVYYyF2z3eUpGCyFEW28CXEBL8=",
+        "owner": "icedos",
+        "repo": "cache-server",
+        "rev": "e5156aecdeab96799446282b101bf5c174ccf35b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "ref": "cache",
+        "repo": "cache-server",
+        "type": "github"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797631142,
+        "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+        "type": "github"
+      }
+    },
+    "icedos": {
+      "inputs": {
+        "cache-server": "cache-server",
+        "nixpkgs": [
+          "icedos-config",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797280334,
+        "narHash": "sha256-4Lv+53kn65VV1wad7ixBcoCn2hL6h2vNYGjktGUa2NE=",
+        "owner": "IceDOS",
+        "repo": "core",
+        "rev": "1be4effd75128108600be1ead9ade0f23d354cfd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "IceDOS",
+        "repo": "core",
+        "type": "github"
+      }
+    },
+    "icedos-config": {
+      "inputs": {
+        "icedos": "icedos",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-gIje6+ypXuE3QPPrJPPU/JXrwZ9SDQHx63jNmEBJEuo=",
+        "path": "/nix/store/h1qabms0x8jzn475y9hvgxn3b4kgymzc-icedos-config",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/h1qabms0x8jzn475y9hvgxn3b4kgymzc-icedos-config",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_apps": {
+      "locked": {
+        "lastModified": 1797692533,
+        "narHash": "sha256-AjE/t2PeritikT0S16bg/dWwcgQltydcIwNQ++Iqv78=",
+        "owner": "icedos",
+        "repo": "apps",
+        "rev": "cd919b689f291c786903b4d118bd862e2ca323fd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "apps",
+        "rev": "cd919b689f291c786903b4d118bd862e2ca323fd",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_hardware": {
+      "locked": {
+        "lastModified": 1797709693,
+        "narHash": "sha256-IPiyNZYDSRoWGj/wUeiDZ5ca+5igzA0fGXKseYjnDIQ=",
+        "owner": "icedos",
+        "repo": "hardware",
+        "rev": "467625a4dcd16f4b6322d30dbe80d3fe142d48b6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "hardware",
+        "rev": "467625a4dcd16f4b6322d30dbe80d3fe142d48b6",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "home-manager": "home-manager",
+        "icedos-config": "icedos-config",
+        "icedos-core": [
+          "icedos-config",
+          "icedos"
+        ],
+        "icedos-github_icedos_apps": "icedos-github_icedos_apps",
+        "icedos-github_icedos_hardware": "icedos-github_icedos_hardware",
+        "nixpkgs": "nixpkgs_2"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
