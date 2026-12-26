@@ -387,8 +387,6 @@ jobs:
       # configs at that sha, so the channel they publish is fully built.
       - name: Stage module repo packages
         if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.source-repo == '')
-        env:
-          GT: ${{ github.token }}
         run: |
           staged=''
           for pin in $ICEDOS_REPO_PINS; do
