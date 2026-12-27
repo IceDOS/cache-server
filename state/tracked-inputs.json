@@ -23,27 +23,27 @@
   "icedos-github_icedos_apps": {
     "rev": "1c815f348574ccad8c611d47252c84382613723f",
     "repo": "",
-    "updated_at": 1798282674
+    "updated_at": 1798388680
   },
   "icedos-github_icedos_hardware": {
     "rev": "d88fd1a99ba3db8ac4d1e32cb930c766dc8f21fe",
     "repo": "",
-    "updated_at": 1798384738
+    "updated_at": 1798388680
   },
   "icedos-github_icedos_kde": {
     "rev": "62a02182c71f994ad03a3876733e7ef3f84a5305",
     "repo": "",
-    "updated_at": 1797532138
+    "updated_at": 1798388680
   },
   "icedos-github_icedos_providers": {
     "rev": "efbf9c9e0ab2b7eb56ddd0dcacfc31273229a55f",
     "repo": "",
-    "updated_at": 1797532138
+    "updated_at": 1798388680
   },
   "icedos-github_icedos_tweaks": {
     "rev": "48a8a2e6b08d490b9d110b92f15521a431f658a6",
     "repo": "",
-    "updated_at": 1797532138
+    "updated_at": 1798388680
   },
   "icedos": {
     "rev": "1be4effd75128108600be1ead9ade0f23d354cfd",
@@ -51,9 +51,9 @@
     "updated_at": 1797357697
   },
   "icedos-github_icedos_desktop": {
-    "rev": "a2a52b7ba15eda7c9942c226b37ade794e234bb5",
+    "rev": "d1b42bf2cf69e675eea83e136f43981833d2c3e5",
     "repo": "",
-    "updated_at": 1798128904
+    "updated_at": 1798388680
   },
   "stylix": {
     "rev": "f65f62832a895a0c7afa81181a163d285aaf3e0f",
@@ -66,8 +66,8 @@
     "updated_at": 1797216178
   },
   "icedos-github_icedos_gaming": {
-    "rev": "a0181d3cc813b06cd09bea8875697baf536e99eb",
+    "rev": "d108828166c4bc71fd61dedfaeb88a406d6fde27",
     "repo": "",
-    "updated_at": 1798302286
+    "updated_at": 1798388680
   }
 }
