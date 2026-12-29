@@ -3,11 +3,11 @@
     "cache-server": {
       "flake": false,
       "locked": {
-        "lastModified": 1798384754,
-        "narHash": "sha256-JmK7FBVwdwMTFCh9S3BNY3WzjrgPdVJOCFBLZ2eqWIk=",
+        "lastModified": 1798548239,
+        "narHash": "sha256-VkkeAJrC0c5KisP5JhfoqkRIAu4ROSIPY3A5dy1igms=",
         "owner": "icedos",
         "repo": "cache-server",
-        "rev": "5d841f6e7c76d123e1262f67dc6bfea9feb004d1",
+        "rev": "f766e8ffebd78500751aac74460abfe10f937273",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
         "type": "github"
       },
       "original": {
